@@ -4,3 +4,5 @@ A diferencia de la rentabilidad, el drawdown mide **la caída máxima desde un p
 
 El objetivo de este repositorio es comprender y visualizar cómo el drawdown afecta el comportamiento de un portafolio o estrategia de trading, más allá de los retornos promedio.  
 Incluye ejemplos prácticos, funciones en Python y visualizaciones que permiten analizar el **Maximum Drawdown**, **Average Drawdown** y la **duración del drawdown** a lo largo del tiempo.
+
+![Gráficos](images/drawdown_example.png)
